@@ -3,9 +3,9 @@ import "./App.css";
 import QrCode from "./components/QrCode";
 function App() {
   return (
-    <div className="container">
+    <main className="container">
       <QrCode />
-    </div>
+    </main>
   );
 }
 

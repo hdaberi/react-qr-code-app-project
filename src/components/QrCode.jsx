@@ -8,8 +8,8 @@ function QrCode() {
           alt="image-qr-code"
           className="qr-img"
           loading="lazy"
-          width="300px"
-          height="300px"
+          width="300"
+          height="300"
         />
       </div>
       <div className="qr-info">

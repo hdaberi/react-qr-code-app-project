@@ -18,11 +18,23 @@
   
   body {
     font-family: var(--font-family);
-    font-size: 15px; /* سایز فونت متن اصلی */
+    font-size: 0.9375rem; /* سایز فونت متن اصلی (15px) */
     background-color: var(--slate-300);
-    min-height: 100vh;
+    min-block-size: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 1rem;
+  }
+
+  /* کاهش حرکت برای کاربرانی که در سیستم‌عامل آن را خواسته‌اند */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
   }
